@@ -17,15 +17,15 @@ Some Other Web Server Running
 `sudo certbot certonly --webroot `
 `sudo certbot certonly --webroot -w /var/www/html -d example.com -d www.example.com `
 
-Step 3 – View Certificate Files
+* Step 3 – View Certificate Files
 `ls -l /etc/letsencrypt/live/example.com/ `
 
 
-How to Renew Let’s Encrypt SSL
+* How to Renew Let’s Encrypt SSL
 `sudo certbot renew --dry-run `
 `sudo certbot renew `
 
-Delete a Let’s Encrypt SSL Certificate
+* Delete a Let’s Encrypt SSL Certificate
 `sudo certbot delete `
 `sudo certbot delete --cert-name example.com`
 
