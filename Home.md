@@ -1,4 +1,4 @@
-* Step 1 – Installing Certbot
+* Step 1 – Installing Certbot\
 `sudo snap install --classic certbot `
 
 * Step 2 – Generate SSL Certificate with Certbot
