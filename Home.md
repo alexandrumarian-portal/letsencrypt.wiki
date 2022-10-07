@@ -3,7 +3,7 @@
 
 * Step 2 – Generate SSL Certificate with Certbot
 
-No Web Server Running
+No Web Server Running\
 `sudo certbot certonly --standalone `\
 `sudo certbot certonly --standalone -d example.com --staple-ocsp -m me@example.com --agree-tos`  
 
